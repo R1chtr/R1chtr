@@ -15,8 +15,8 @@ My work sits between pure mathematics, formal verification, and low-level system
 
 ---
 
-> *"Now the song is nearly over*  
-> *We may never find out what it means*  
-> *Still there's a light I hold before me*  
-> *You're the measure of my dreams."*  
+> *"Now the song is nearly over<br>
+> We may never find out what it means<br>
+> Still there's a light I hold before me<br>
+> You're the measure of my dreams."*<br>
 > — **Shane MacGowan**
