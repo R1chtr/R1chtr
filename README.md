@@ -1,8 +1,6 @@
-### R1chtr
-
 Trying to figure out the universe.
 
-When a problem is solved and the proof is right, nothing else is needed. 
+When a problem is solved and the proof is right, nothing else is needed.
 
 My work sits between pure mathematics, formal verification, and low-level systems. I care about substance over noise—if you're serious about solving hard problems, I'm always open to collaborating.
 
@@ -14,3 +12,11 @@ My work sits between pure mathematics, formal verification, and low-level system
 #### Contributing to
 - **[systemd](https://github.com)** — System and service manager internals.
 - **[poudriere](https://github.com)** — FreeBSD package build and test environments.
+
+---
+
+> *"Now the song is nearly over*  
+> *We may never find out what it means*  
+> *Still there's a light I hold before me*  
+> *You're the measure of my dreams."*  
+> — **Shane MacGowan**
