@@ -13,5 +13,4 @@ My work sits between pure mathematics, formal verification, and low-level system
 
 #### Contributing to
 - **[systemd](https://github.com)** — System and service manager internals.
-- **[htop](https://github.com)** — Interactive process monitoring.
 - **[poudriere](https://github.com)** — FreeBSD package build and test environments.
