@@ -1,16 +1,17 @@
-## Hi there 👋
+### R1chtr
 
-<!--
-**R1chtr/R1chtr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trying to figure out the universe.
 
-Here are some ideas to get you started:
+When a problem is solved and the proof is right, nothing else is needed. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work sits between pure mathematics, formal verification, and low-level systems. I care about substance over noise—if you're serious about solving hard problems, I'm always open to collaborating.
+
+#### Focus
+- **Math Research** — Primarily number theory and geometry, while staying open to any deep problem worth solving.
+- **Formal Proofs & AI** — Machine-checked proofs in **Lean 4** and **agentic solving** architectures for automated mathematical reasoning.
+- **Systems** — Low-level infrastructure, C, Rust, and Unix internals.
+
+#### Contributing to
+- **[systemd](https://github.com)** — System and service manager internals.
+- **[htop](https://github.com)** — Interactive process monitoring.
+- **[poudriere](https://github.com)** — FreeBSD package build and test environments.
