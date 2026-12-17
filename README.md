@@ -10,8 +10,8 @@ My work sits between pure mathematics, formal verification, and low-level system
 - **Systems** — Low-level infrastructure, C, Rust, and Unix internals.
 
 #### Contributing to
-- **[systemd](https://github.com)** — System and service manager internals.
-- **[poudriere](https://github.com)** — FreeBSD package build and test environments.
+- **[systemd](https://github.com/systemd/systemd)** — System and service manager internals.
+- **[poudriere](https://github.com/freebsd/poudriere)** — FreeBSD package build and test environments.
 
 ---
 
